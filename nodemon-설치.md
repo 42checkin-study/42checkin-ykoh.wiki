@@ -14,7 +14,7 @@ npm install -D nodemon
 ```
 
 ## npm command 수정
-`nodemon`을 사용하기 위해, 아래부분을 찾아 다음과 같이 수정하였습니다.
+`nodemon`을 사용하기 위해, `package.json`에서 아래부분을 찾아 다음과 같이 수정하였습니다.
 ```json
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
